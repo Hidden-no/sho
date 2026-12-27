@@ -1,0 +1,29 @@
+{
+  "skills": {
+    "pr-format": {
+      "commit": "8f8d059a7226513c6e0e12eefaee0367cd9ad7b0",
+      "computedHash": "2b12fac7586856271853b7ab0cc93f78c527ca0cfb30eb15c183854ff710af98",
+      "installMode": "copy",
+      "skillPath": "pr-format/skills/pr-format/SKILL.md",
+      "source": "Hidden-no/skills",
+      "sourceType": "github"
+    },
+    "pr-review": {
+      "commit": "8f8d059a7226513c6e0e12eefaee0367cd9ad7b0",
+      "computedHash": "60a0388018be517a5e84094aa44527ba888bf87bf0ea16b19dcfbdaecc04d787",
+      "installMode": "copy",
+      "skillPath": "pr-review/skills/pr-review/SKILL.md",
+      "source": "Hidden-no/skills",
+      "sourceType": "github"
+    },
+    "pr-tree": {
+      "commit": "8f8d059a7226513c6e0e12eefaee0367cd9ad7b0",
+      "computedHash": "e36d044f26578e5a0cfe0ce4b4d637d383c5d5c91c1a0526b1687e87ee518ea4",
+      "installMode": "copy",
+      "skillPath": "pr-tree/skills/pr-tree/SKILL.md",
+      "source": "Hidden-no/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
